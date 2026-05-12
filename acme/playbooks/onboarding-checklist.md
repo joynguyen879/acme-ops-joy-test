@@ -1,7 +1,7 @@
 # Onboarding Checklist
 
 ## Before Day 1
-- Confirm signed offer and start date.
+- Confirm signed offer and start date. hello
 - Provision accounts and equipment.
 - Prepare welcome packet and schedule.
 
@@ -11,6 +11,6 @@
 - Assign a buddy and set expectations.
 
 ## First 30 Days
-- Schedule check-ins with manager.
+- Schedule check-ins with manager. Hello world
 - Review role goals and success metrics.
 - Capture early feedback and questions.
